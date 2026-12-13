@@ -1,0 +1,30 @@
+# https://api.wowrouter.org/v1/models
+model: deepseek/deepseek-v4-pro-0813
+label:
+  en_US: "DeepSeek V4 Pro 0813"
+model_type: llm
+features:
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+model_properties:
+  mode: chat
+  context_size: 1048576
+parameter_rules:
+  - name: max_tokens
+    use_template: max_tokens
+    default: 4096
+    min: 1
+    max: 393216
+  - name: fallback_model
+    label:
+      en_US: Fallback model
+    type: string
+    help:
+      en_US: Optional second WowRouter model ID. If this model fails before producing output, the plugin retries the same request once on the fallback model.
+    required: false
+pricing:
+  input: "0.605"
+  output: "2.2"
+  unit: "0.000001"
+  currency: USD
