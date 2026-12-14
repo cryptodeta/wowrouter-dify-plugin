@@ -2,6 +2,10 @@ version: 0.0.1
 type: plugin
 author: wowrouter
 name: wowrouter
+tags:
+  - llm
+repo: https://github.com/cryptodeta/wowrouter-dify-plugin
+contact: support@wowrouter.org
 label:
   en_US: WowRouter
 description:
@@ -22,8 +26,13 @@ resource:
 plugins:
   models:
     - provider/wowrouter.yaml
+network:
+  domains:
+    - api.wowrouter.org
+    - wowrouter.org
 meta:
   version: 0.0.1
+  minimum_dify_version: '1.0.0'
   arch:
     - amd64
     - arm64

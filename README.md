@@ -24,4 +24,5 @@ rate-limited or unavailable.
 ## Contact
 
 - Website: https://wowrouter.org
+- Support: support@wowrouter.org
 - Source repository: https://github.com/cryptodeta/wowrouter-dify-plugin
