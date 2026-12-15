@@ -3,7 +3,7 @@ type: plugin
 author: wowrouter
 name: wowrouter
 tags:
-  - llm
+  - other
 repo: https://github.com/cryptodeta/wowrouter-dify-plugin
 contact: support@wowrouter.org
 label:
